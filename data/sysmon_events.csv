@@ -1,0 +1,4 @@
+timestamp,hostname,process,parent_process,commandline
+2026-05-02 10:01:14,DC01,powershell.exe,cmd.exe,powershell -enc SQBuAHYAbwBrAGUALQBXAGUAYgBSAGUAcQB1AGUAcwB0
+2026-05-02 10:02:21,DC02,powershell.exe,explorer.exe,powershell Get-Process
+2026-05-02 10:05:43,SRV01,powershell.exe,services.exe,powershell -enc VwByAGkAdABlAC0ASABvAHMAdAAgAEgAZQBsAGwAbwA=
